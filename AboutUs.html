@@ -1,0 +1,177 @@
+<html>
+    <head>
+        <title>Maturski rad Nerina Cengic</title>
+        <link rel='stylesheet' href='style.css'>
+        <link href='https:fonts.googleapis.com/css?family=Dosis&display=swap' rel='stylesheet'>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+     <style>
+           
+            .image2 {
+           width: 100%;
+           height: auto;
+         }
+         h2 {
+            margin-left: 20px;
+            margin-right: 10px;
+            margin-bottom: 20px;
+         }
+         p{
+            margin-left: 20px;
+            margin-right: 10px;
+            margin-bottom: 20px;
+         }
+    
+         * {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* The grid: Four equal columns that floats next to each other */
+.column {
+  float: left;
+  width: 25%;
+  padding: 20px;
+}
+
+/* Style the images inside the grid */
+.column img {
+  opacity: 0.8; 
+  cursor: pointer; 
+}
+
+.column img:hover {
+  opacity: 1;
+}
+
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.container {
+  position: relative;
+  display: none;
+}
+
+
+#imgtext {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 20px;
+}
+
+
+.closebtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: white;
+  font-size: 35px;
+  cursor: pointer;
+}
+
+           </style>
+    </head>
+    <body>
+        <div class='hero'>
+            <div class='navbar'>
+                <img src='img/logo.png'>
+                <ul>
+                 <li><a href='index.html'>Home</a></li>
+                 <li><a href='AboutUs.html'>AboutUs</a></li>
+                 <li><a href='Contact.html'>Contact</a></li>
+                </ul>
+                </div>
+
+
+
+                <section>
+                    <h2>Ko smo mi?</h2>
+                    <article>
+                    <p>Blossom je firma koja se bavi isporukom cvijeća i poklona u Sarajevu i široj okolini.</p>
+                    </article>
+                    <article>
+                    <h2>Kako dostavljamo cvijeće?</h2>
+                    <p>Dostavu obavljaju naši radnici tamo gdje imamo prodajna mjesta, a tamo gdje nemamo, dostava se vrši preko lokalnih cvijećara sa kojima imamo potpisane ugovore o saradnji.
+                    Bitno nam je da naglasimo da aranžmane ne dostavljamo poštom tj. uvijek stižu svježi i svježe aranžirani.</p>
+                    </article>
+                    <article>
+                    <h2>Kako plaćate za cvijeće?</h2>
+                    <p>Plaćanje se vrši na jedan od sledećih načina:
+                    - kreditnom karticom 
+                    - PayPal-om
+                    - uplatom na račun naše firme
+                    
+                    Prihvatamo kartice: Visa, EuroCard, MasterCard, DinersClub i mnoge druge. 
+                    U svakom slučaju, plaćanje je obezbijeđeno vrhunskom tehnologijom sertifikovanom od strane nadležnih institucija kako kod nas tako i u svijetu.</p>
+                    </article>
+                    
+            <p>&nbsp;</p>
+                    <div style="text-align:center">
+
+                        <h2>Naša galerija</h2>
+                      
+                      </div>
+                      
+                   
+                      <div class="row">
+                        <div class="column">
+                          <img src="img/galerija1.jpg"  style="width:100%" onclick="myFunction(this);">
+                        </div>
+                        <div class="column">
+                          <img src="img/galerija2.jpg"  style="width:105%" onclick="myFunction(this);">
+                        </div>
+                        <div class="column">
+                            <img src="img/galerija4.jpg"  style="width:107%" onclick="myFunction(this);">
+                          
+                        </div>
+                        <div class="column">
+                            <img src="img/galerija3.jpg" style="width:85%" onclick="myFunction(this);">
+                        </div>
+                      </div>
+                      
+                      <div class="container">
+                        <span onclick="this.parentElement.style.display='none'" class="closebtn">&times;</span>
+                        <img id="expandedImg" style="width:100%">
+                        <div id="imgtext"></div>
+                      </div>
+                      <p>&nbsp;</p>
+                      <p>&nbsp;</p>
+                      <!--JAVA SCRIPT-->    
+                      <script>
+                      function myFunction(imgs) {
+                        var expandImg = document.getElementById("expandedImg");
+                        var imgText = document.getElementById("imgtext");
+                        expandImg.src = imgs.src;
+                        imgText.innerHTML = imgs.alt;
+                        expandImg.parentElement.style.display = "block";
+                      }
+                      </script>
+<article>
+  <button onclick="test1()">Obrisati</button>
+</article>
+<script type="text/javascript">
+  function test1()
+   {
+     document.write("Sadržaj je obrisan.");
+   }
+</script>
+
+
+            </body>
+
+       
+   
+
+</html>

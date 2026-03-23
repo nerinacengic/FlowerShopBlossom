@@ -1,0 +1,357 @@
+*{
+    margin:0;
+    padding: 0;
+font-family: "Dosis", sans-serif;
+}
+.hero
+{
+    width: 80%;
+    margin: auto;
+}
+.navbar 
+{
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+}
+ul {
+    flex:1 ;
+    text-align: right;
+}
+
+ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 0 25px;
+}
+ul li a
+{
+text-decoration: none;
+color:#000 ;
+padding: 0 10 px;
+
+}
+ul li a:hover{
+    color: rgb(81, 12, 83);
+
+}
+.banner
+{
+    display: flex;
+    margin-top: 80px;
+}
+ .left-column, .right-column 
+ {
+ flex-basis: 50%;
+ }
+ .right-column img 
+ {
+    width: 100%;
+ }
+ .left-column h1
+ {
+    font-size: 80px;
+
+ }
+ .left-column h3
+ {
+    font-size: 35px;
+    
+ }
+ span
+ {
+    color: rgb(107, 11, 107);
+ }
+ .left-column p
+ {
+    font-size: 14px;
+    color: #999;
+    margin: 50px 0;
+    
+ }
+ .btn button 
+ {
+    padding: 7px 30px;
+    margin-right: 15px;
+    outline: none;
+    border: 1px solid rgb(243, 181, 252);
+    border: radius 20px; 
+    cursor: pointer;
+    color:rgb(212, 139, 196);
+    background: transparent;
+ }
+ .btn .primary-btn
+ {
+    background: linear-gradient(rgb(236, 131, 252), rgb(238, 188, 227));
+ box-shadow: 0 2px 15px rgba(248,38,103,0.26);
+ color: #fff;
+}
+.btn{
+    margin-bottom: 50px ;
+}
+.social-icons
+{
+    width: 200px;
+    text-align: center;
+    opacity: .4;
+    position: relative;
+    margin-left:160px ;
+
+}
+.social-icons img{
+    height:30px ;
+    margin: 0 14px;
+}
+.social-icons::after{
+    content:"";
+    width: 150px;
+    height:1px ;
+    background: #000;
+    position:absolute;
+    left:-160px;
+    top:10px;
+}
+.krug
+{ margin-top: -32px;
+    height: 110px;
+    width: 120px;
+    margin-bottom: 43px;
+    margin-left: -27px;
+}
+.heading
+{
+    text-align: center;
+    font-size: 4rem;
+    color:#000000;
+    padding: 1rem;
+    margin:2rem 0;
+    background: rgb(255, 255, 255);
+}
+.about .row
+{
+    display: flex;
+    align-items: center;
+    gap: 2rem ;
+    flex-wrap: wrap ;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+.about .row .slikaonama
+{
+    flex:1 1 40rem;
+    position: relative;
+
+}
+
+.about .row .slikaonama img 
+
+{
+   width:80%;
+   border:1.5rem solid #fff;
+   border-radius: .5rem;
+   box-shadow: 0.5rem 1 rem rgba(0,0,0,.1);
+ height: 80%;
+ object-fit: cover;
+ margin-left: 60px;
+
+}
+
+.about .row .content 
+{
+    flex: 1 1 40rem;
+
+}
+.about .row .content h3
+{
+    font-size: 3rem;
+    color: #333; 
+
+}
+.about .row .content p
+{
+    font-size: 1rem;
+    color: #999; 
+    padding-top: 1rem;
+    line-height:1 ;
+    margin-right: 75px;
+
+} 
+.about .row .content .onamadugme 
+
+{
+    padding: 7px 30px;
+    margin-right: 15px;
+    outline: none;
+    border: 1px solid rgb(243, 181, 252);
+    border: radius 20px; 
+    cursor: pointer;
+    color:rgb(107, 62, 97);
+    background: transparent;
+ }
+
+ .products .box-container 
+ {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-left: 80px;
+    margin-right: 80px;
+    margin-bottom: 40px;
+ }
+
+ .products .box-container .box
+ {
+    flex: 1 1 30rem;
+    border-radius: .5rem;
+    border: 0.5rem solid #fff;
+    position: relative;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+ margin-top: 20px;
+}
+
+ .products .box-container .box .discount
+ {
+    position: absolute;
+    top: 1rem; left: 1rem;
+    padding-left: .7rem 1rem;
+    font-size: 2rem;
+    color: var(--pink);
+    background: rgba(255,51,153,.05);
+    z-index: 1;
+    border-radius: .5rem;
+ }
+ .products .box-container .box .cvijece
+ {
+    position: relative;
+    text-align: center;
+    padding-top: 2rem;
+    overflow: hidden;
+    
+ }
+ .products .box-container .box .cvijece img 
+ {
+ height: 20rem;
+ 
+ }
+ .products .box-container .box:hover .cvijece img 
+ {
+transform: scale(1.1);
+ }
+ .products .box-container .box .cvijece .ikonice
+ {
+position: absolute;
+bottom: -7rem;left:0; right: 0;
+display: flex;
+
+ }
+ .products .box-container .box:hover .cvijece .ikonice
+
+ {
+    bottom: 0;
+ }
+ .products .box-container .box .cvijece .ikonice a
+ {
+height: 5rem;
+line-height: 5rem;
+font-size: 2rem;
+width: 50%;
+background:#d6bbd4;
+color:#fff ;
+ }
+
+ .products .box-container .box:hover .cvijece .ikonice .cart-btn
+ {
+    border-left: .1rem solid #fff7;
+    border-right: .1rem solid #fff7;
+    width:100%;
+
+ }
+ .products .box-container .box:hover .cvijece .ikonice a:hover{
+    background: #8d7288;
+ }
+ .products .box-container .box .sadrzaj 
+ {
+    padding: 1rem;
+    text-align: center;
+ }
+ .products .box-container .box .sadrzaj h3 
+ { font-size: 2rem;
+    color:#333;
+    font-family: "Dosis", sans-serif;
+
+
+ }
+ .products .box-container .box .sadrzaj .price
+ { font-size: 2.5rem;
+    color:rgb(114, 87, 110);
+    font-weight: bolder;
+    padding-top:0.5rem;
+ }
+ .products .box-container .box .sadrzaj .price span 
+ { font-size: 1.5rem;
+    color:#999;
+    font-weight: lighter;
+   text-decoration: line-through;
+ }
+ footer{
+   
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgb(177, 151, 173);
+    height: auto;
+    width: 100vw;
+    font-family: "Open Sans";
+    padding-top: 40px;
+    color: #fff;
+ }
+   
+.footer-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+.footer-content h3{
+    font-size: 1.8rem;
+    font-weight: 400;
+    text-transform: capitalize;
+    line-height: 3rem;
+    font-style: border;
+}
+.footer-content p{
+    max-width: 500px;
+    margin: 10px auto;
+    line-height: 28px;
+    font-size: 20px;
+}
+.socials{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1rem 0 3rem 0;
+}
+.socials li{
+    margin: 0 10px;
+}
+.socials a{
+    text-decoration: none;
+    color: #fff;
+}
+.socials a i{
+    font-size: 1.1rem;
+    transition: color .4s ease;
+
+}
+.socials a:hover i{
+    color: rgb(1, 5, 5);
+}
+.ljubicica
+{
+    color: #530545;
+   font-weight: 900;
+}
+
+
